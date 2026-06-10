@@ -35,8 +35,8 @@ Winbond Secure Flash is an organization dedicated to developing and maintaining 
 - **[Testing Guide](../../wiki)** - Testing procedures and best practices - TBD
 - **[Deployment Guide](../../wiki)** - How to deploy and release - TBD
 
-### Troubleshooting
-- **[FAQ](../../wiki)** - Frequently asked questions
+### Troubleshooting 
+- **[FAQ](../../wiki/FAQ)** - Frequently asked questions
 - **[Common Issues](../../wiki)** - Known issues and solutions
 - **[Troubleshooting Guide](../../wiki)** - Debugging and problem-solving
 
