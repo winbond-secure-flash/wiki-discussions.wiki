@@ -43,7 +43,6 @@ Winbond Secure Flash is an organization dedicated to developing and maintaining 
 ### Support Channels
 1. **GitHub Discussions** - Ask questions and discuss ideas in our [Discussions](https://github.com/winbond-secure-flash/wiki-discussions/discussions) forum
 2. **Wiki** - Search this wiki for common topics and solutions
-3. **Community** - Engage with other developers and contributors
 
 ---
 
