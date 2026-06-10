@@ -18,22 +18,13 @@ Winbond Secure Flash is an organization dedicated to developing and maintaining 
 
 1. **New to the organization?** Check out our [Getting Started Guide](#)
 2. **Looking for project documentation?** Browse our [Projects](#) section
-3. **Want to contribute?** Read our [Contributing Guidelines](#)
-4. **Have questions?** Visit our [Discussions](../../discussions)
+3. **Have questions?** Visit our [Discussions](../../discussions)
 
 ## Documentation
 
 ### Core Documentation
 - **[Project Overview](../../wiki)** - High-level overview of all projects - TBD
 - **[Architecture Guide](../../wiki)** - System design and architecture documentation - TBD
-- **[API Reference](../../wiki)** - Complete API documentation - TBD
-- **[Configuration Guide](../../wiki)** - Setup and configuration instructions - TBD
-
-### Tutorials & Guides
-- **[Development Setup](../../wiki)** - How to set up your development environment - TBD
-- **[Building from Source](../../wiki)** - Step-by-step build instructions - TBD
-- **[Testing Guide](../../wiki)** - Testing procedures and best practices - TBD
-- **[Deployment Guide](../../wiki)** - How to deploy and release - TBD
 
 ### Troubleshooting 
 - **[FAQ](https://github.com/winbond-secure-flash/wiki-discussions/wiki/FAQ)** - Frequently asked questions
