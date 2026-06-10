@@ -1,5 +1,3 @@
-# Winbond Secure Flash Wiki
-
 Welcome to the **Winbond Secure Flash** organization wiki! This is the central hub for documentation, guides, and discussions related to our secure flash projects and initiatives.
 
 ## 📚 Table of Contents
