@@ -51,5 +51,5 @@ Winbond Secure Flash is an organization dedicated to developing and maintaining 
 
 **Last Updated:** 2026-06-10
 
-For questions or suggestions about this wiki, please [open a discussion](../../discussions).
+For questions or suggestions about this wiki, please [open a discussion](https://github.com/winbond-secure-flash/wiki-discussions/discussions).
 
