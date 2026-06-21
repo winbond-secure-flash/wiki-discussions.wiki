@@ -4,9 +4,9 @@ Welcome to the **Winbond Secure Flash** organization wiki! This is the central h
 
 - [About](#about)
 - [Quick Start](#quick-start)
-- [Documentation](#documentation)
 - [Resources](#resources)
 - [Getting Help](#getting-help)
+- [Repositories](#repositories)
 
 ## About
 
@@ -14,15 +14,20 @@ Winbond Secure Flash is an organization dedicated to developing and maintaining 
 
 ## Quick Start
 
-1. **New to the organization?** Check out our [Getting Started Guide](#)
-2. **Looking for project documentation?** Browse our [Projects](#) section
-3. **Have questions?** Visit our [Discussions](../../discussions)
+1. **What is secure flash?** TBD
+2. **How to build a sample project with Secure Flash?** TBD
 
-## Documentation
+## Repositories
 
-### Core Documentation
-- **[Project Overview](../../wiki)** - High-level overview of all projects - TBD
-- **[Architecture Guide](../../wiki)** - System design and architecture documentation - TBD
+- [spiprog](https://github.com/winbond-secure-flash/spiprog) - cli utility for reading/writing/erasing standard flash given spi callback
+- [spi-bridge](https://github.com/winbond-secure-flash/spi-bridge) - compilation of spi bridge implementations required for secure flash integration
+- [w77x-compat-suite](https://github.com/winbond-secure-flash/w77x-compat-suite) - compilation of secure flash projects which demnstarates non secure ( legacy ) usage 
+
+
+## Documentation (TBD)
+
+-
+-
 
 ### Troubleshooting 
 - **[FAQ](https://github.com/winbond-secure-flash/wiki-discussions/wiki/FAQ)** - Frequently asked questions
@@ -31,22 +36,20 @@ Winbond Secure Flash is an organization dedicated to developing and maintaining 
 
 ## Resources
 
+### Secure Flash Chips Datasheets (TBD)
+-
+-
 ### Related Repositories
-- Browse all organization repositories: [Winbond Secure Flash GitHub](https://github.com/winbond-secure-flash)
+- read/program/erase standard flash [flashrom utility](https://flashrom.org)
 
 ### External Resources
-- [Winbond Official Website](https://www.winbond.com)
-- [GitHub Documentation](https://docs.github.com)
+- Winbond official [website](https://www.winbond.com)
+
 
 ## Getting Help
+- Post you question in [discussions forum](https://github.com/winbond-secure-flash/wiki-discussions/discussions)
 
-### Support Channels
-1. **GitHub Discussions** - Ask questions and discuss ideas in our [Discussions](https://github.com/winbond-secure-flash/wiki-discussions/discussions) forum
-2. **Wiki** - Search this wiki for common topics and solutions
 
 ---
 
 **Last Updated:** 2026-06-10
-
-For questions or suggestions about this wiki, please [open a discussion](https://github.com/winbond-secure-flash/wiki-discussions/discussions).
-
