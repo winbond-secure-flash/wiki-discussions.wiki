@@ -18,10 +18,16 @@ Beyond achieving Common Criteria certification, TrustME® Secure Flash ensures e
 
 ## Core Security Features
 
-- **Post-Quantum Cryptography (PQC):** Supports PQC algorithms to defend against emerging quantum computing threats and future-proof system security.
-- **Multi-layer Access Control:** Features key management allowing multiple independent memory partitions, each secured with dedicated keys and encryption policies.
-- **Safety & Regulatory Compliance:** Fully compliant with global cybersecurity regulations and functional safety standards, including **ISO 21434** and **ISO 26262**.
-- **Hardware-Enforced Protection:** Safeguards against unauthorized access, code/data tampering, replay, rollback, side-channel (SCA/DPA), and fault injection attacks.
+- **Post-Quantum Cryptography (PQC):** Integrates PQC algorithms compliant with **CNSA 2.0** guidelines, featuring **Leighton-Micali Signatures (LMS/LMS-OTS)** for secure OTA firmware signatures, authentication, and remote supply chain attestation.
+- **Root of Trust & Firmware Resiliency:** Establishes a hardware-enforced Secure Root of Trust (RoT) for IoT devices, guaranteeing secure code/data storage, secure OTA updates, and platform firmware resiliency assurance (**NIST SP 800-193**).
+- **Hardware-Enforced Protection:** Offers multi-layer access control with independent, key-secured memory partitions. Features local and remote secure channels with end-to-end encryption, authentication, and protection against unauthorized access, code/data tampering, replay, rollback, side-channel attacks (SCA/DPA), and fault injection.
+
+## Security & Regulatory Certifications
+
+- **ISO Standards:** Compliant with **ISO 21434** (Cybersecurity Engineering) and **ISO 26262** (Functional Safety).
+- **Security Evaluated & Certified:** Certified for **Common Criteria EAL 2+** and **SESIP Level 2** (mapped to **IEC 62443** & **NIST 8259A**).
+- **Cryptographic Module Validation:** Validated under **FIPS 140-3 CMVP**.
+
 
 ---
 
