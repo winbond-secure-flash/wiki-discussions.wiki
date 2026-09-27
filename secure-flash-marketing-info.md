@@ -1,4 +1,3 @@
-## Overview
 **TrustME® Secure Flash** provides robust code and data storage protection, serving as a foundational hardware solution for trusted boot and resilient firmware updates in IoT, automotive, industrial, and computing systems.
 
 Beyond achieving Common Criteria certification, TrustME® Secure Flash ensures end-to-end security by integrating secure chip production, software design, and key provisioning services directly from the manufacturing stage.
