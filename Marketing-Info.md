@@ -4,6 +4,18 @@ Beyond achieving Common Criteria certification, TrustME® Secure Flash ensures e
 
 ---
 
+<p align="center">
+<div align="center">
+  <a href="https://www.winbond.com/hq/product/code-storage-flash/trustme-secure/" target="_blank">
+    <picture>      
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.winbond.com/export/sites/winbond/product/code-storage-flash/trustme-secure/TrustME-Products-rev-3-resize.jpg">
+      <source media="(prefers-color-scheme: light)" srcset="https://www.winbond.com/export/sites/winbond/product/code-storage-flash/trustme-secure/TrustME-Products-rev-3-resize.jpg">
+      <img alt="Switch logo depending on dark or light mode.">
+    </picture>
+  </a>
+ </div>
+</p>
+
 ## Core Security Features
 
 - **Post-Quantum Cryptography (PQC):** Supports PQC algorithms to defend against emerging quantum computing threats and future-proof system security.
@@ -12,6 +24,18 @@ Beyond achieving Common Criteria certification, TrustME® Secure Flash ensures e
 - **Hardware-Enforced Protection:** Safeguards against unauthorized access, code/data tampering, replay, rollback, side-channel (SCA/DPA), and fault injection attacks.
 
 ---
+
+<p align="center">
+<div align="center">
+  <a href="https://www.winbond.com/hq/product/code-storage-flash/trustme-secure/" target="_blank">
+    <picture>      
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.winbond.com/export/sites/winbond/product/code-storage-flash/trustme-secure/TrustME-Applications-rev3-resize.jpg">
+      <source media="(prefers-color-scheme: light)" srcset="https://www.winbond.com/export/sites/winbond/product/code-storage-flash/trustme-secure/TrustME-Applications-rev3-resize.jpg">
+      <img alt="Switch logo depending on dark or light mode.">
+    </picture>
+  </a>
+ </div>
+</p>
 
 ## Target Applications
 
