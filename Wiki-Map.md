@@ -1,5 +1,3 @@
-## 🗺️ Wiki Navigation Map
-
 <details>
 <summary>📁 <b>Secure Flash Overview</b></summary>
 
