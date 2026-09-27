@@ -1,4 +1,4 @@
-# [Winbond TrustME® Secure Flash Memory](https://www.winbond.com/hq/product/code-storage-flash/trustme-secure/?__locale=en)
+# [TrustME® Secure Flash Memory](https://www.winbond.com/hq/product/code-storage-flash/trustme-secure/?__locale=en)
 
 ## Overview
 **TrustME® Secure Flash** provides robust code and data storage protection, serving as a foundational hardware solution for trusted boot and resilient firmware updates in IoT, automotive, industrial, and computing systems.
