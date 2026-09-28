@@ -1,9 +1,8 @@
 
 <details>
-<summary>📁 <b>Public Material</b></summary>
+<summary>📁 <b>Intro</b></summary>
 
 * 📄 [[Marketing Info]]  
-* 📄 [[Resources]]  
 
 </details>
 
