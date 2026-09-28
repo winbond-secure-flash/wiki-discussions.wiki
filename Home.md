@@ -2,8 +2,6 @@
 <details>
 <summary>📁 <b>Secure Flash Quickstart</b></summary>
 
-* 📄 [[Architechture]]  
-* 📄 [[Integration Guide]]
 </details>
 
 <details>
