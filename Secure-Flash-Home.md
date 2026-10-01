@@ -1,19 +1,18 @@
 
 <details>
-<summary>📁 <b>Secure Flash Public Material</b></summary>
+<summary>📁 <b>Intro</b></summary>
 
 * 📄 [[Marketing Info]]  
-* 📄 [[Resources]]  
 
 </details>
 
 <details>
-<summary>📁 <b>Secure Flash HOWTOs</b></summary>
+<summary>📁 <b>HOWTOs</b></summary>
 
 </details>
 
 <details>
-<summary>📁 <b>Secure Flash Refference Projects</b></summary>
+<summary>📁 <b>Reference Projects</b></summary>
  
   * 📄 [PCKS11 app over OPTEE + W77Q / Renesas board ](https://github.com/winbond-secure-flash/pcks-11)  
   
