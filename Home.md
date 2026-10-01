@@ -8,7 +8,7 @@
 </details>
 
 <details>
-<summary>📁 <b>Secure Flash Quickstart</b></summary>
+<summary>📁 <b>Secure Flash HOWTOs</b></summary>
 
 </details>
 
