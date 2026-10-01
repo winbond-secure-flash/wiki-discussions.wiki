@@ -3,6 +3,7 @@
 <summary>📁 <b>Intro</b></summary>
 
 * 📄 [[Marketing Info]]  
+* 📄 [[Certifications]] 
 
 </details>
 
