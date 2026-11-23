@@ -52,8 +52,8 @@ Beyond achieving Common Criteria certification, TrustME® Secure Flash ensures e
 
 | Series | Voltage | Density Range | Highlights & Certifications | Drop-in replacement |  Primary Applications |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **W77T-NW** | 1.8V | 64Mb – 1Gb | Secure and Safe Octal SPI Flash, 400MB/s BW, PQC safe, CC EAL 2+, FIPS 140-3 CMVP, ASIL-D, AEC-Q100 AG2 | W35T Octal NOR Flash |Automotive |
 | **W77Q-NW** | 1.8V | 64Mb – 1Gb | Secure SPI Flash , PQC safe, CC EAL 2+, FIPS 140-3 CMVP | W25Q QSPI NOR Flash | AI, Networking, Server, Industrial, IoT |
 | **W77Q-JW** | 1.8V | 16Mb – 128Mb | Secure SPI Flash , CC EAL 2+, FIPS 140-3 CMVP, ASIL-C, AEC-Q100 AG2 | W25Q QSPI NOR Flash | Networking, Automotive, Server, Industrial, IoT |
 | **W77Q-JV** | 3.0V | 64Mb – 128Mb | Secure SPI Flash , CC EAL 2+, FIPS 140-3 CMVP, ASIL-C, AEC-Q100 AG2 | W25Q QSPI NOR Flash | Networking, Automotive, Server, Industrial, IoT |
+| **W77T-NW** | 1.8V | 64Mb – 1Gb | Secure and Safe Octal SPI Flash, 400MB/s BW, PQC safe, CC EAL 2+, FIPS 140-3 CMVP, ASIL-D, AEC-Q100 AG2 | W35T Octal NOR Flash |Automotive |
 | **W75F** | 1.8V | 4Mb – 32Mb | High-security SPI Flash, CC EAL 5+, EUCC, ASIL-D, AEC-Q100 AG2, Secure XiP, Tamper & SCA/DPA resistant | Custom instruction-set | Electronic wallet, Integrated UICC / Secure Elements (SE), iSIM |
